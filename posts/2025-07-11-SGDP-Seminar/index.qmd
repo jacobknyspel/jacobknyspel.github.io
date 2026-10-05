@@ -13,7 +13,17 @@ draft: false # setting this to `true` will prevent your post from appearing on y
 image: sgdp-collage-thumbnail.webp
 ---
 
-Below is a recording of the 15 minute talk I gave at the SGDP centre on 10/07/2025 as part of their weekly seminar series. I discuss my first PhD project, which was an exploration of how gene-environment interactions in PTSD differ across traumatic experiences. Please forgive the audio quality.
+Below is a recording of the 15 minute talk I gave at the [SGDP centre](https://www.kcl.ac.uk/sgdp) on 10/07/2025 as part of their weekly seminar series. I discuss my first PhD project, which was an exploration of how gene-environment interactions in PTSD differ across traumatic experiences. Please forgive the audio quality. This project has since been published in the *European Journal of Psychotraumatology*.
+
+<ul class="fa-ul">
+
+  <li class="li-pad"><span class="fa-li"><i class="fa-solid fa-file-pen"></i></span>
+    <u>**Knyspel, J.**</u>, Kakar, S., Carnegie, A., Kalsi, G., Meldrum. L., Smith, I., Bristow, S., Davies, M., Armour, C., Eley, T.C., Breen, G., Wong, C.C.Y., & Coleman, J.R.I. (2026). Identifying differential interactions of traumatic experiences with genetic risk for posttraumatic stress disorder. *European Journal of Psychotraumatology*, *17*(1), 2709319. <https://doi.org/10.1080/20008066.2026.2709319><br>
+    <span class="badge bg-success">Open Access {{<ai open-access>}}</span>
+    [<span class="badge bg-info bg-link">Download PDF {{<fa file-pdf>}}</span>](https://www.tandfonline.com/doi/pdf/10.1080/20008066.2026.2709319?download=true)
+  </li>
+  
+</ul>
 
 ::: callout-note
 ## Feel free to reach out to me with any questions or for a copy of the slides!

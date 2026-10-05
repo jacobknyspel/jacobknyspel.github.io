@@ -1,0 +1,22 @@
+---
+title: "2026 SGDP Seminar"
+# author:
+  # - name: Jacob Knyspel
+  #   url: https://jacobknyspel.github.io/
+  #   orcid: 0000-0001-5600-4826
+  #   affiliation: Social, Genetic & Developmental Psychiatry Centre, Kings College London
+date: 06-11-2026
+categories: [ptsd, depression, anxiety, network analysis]
+# citation: 
+#   url: https://jacobknyspel.github.io/posts/YYYY-MM-DD-test-post/ 
+draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
+image: sgdp-collage-thumbnail.webp
+---
+
+Below is a recording of the 15 minute talk I gave at the [SGDP centre](https://www.kcl.ac.uk/sgdp) on 11/06/2026 as part of their weekly seminar series. I discuss my second PhD project, in which I explored the influence of common genetic and environmental risk factors on networks of depression, anxiety and PTSD symptoms in the UK Biobank.
+
+::: callout-note
+## Feel free to reach out to me with any questions or for a copy of the slides!
+:::
+
+{{< video sgdp_seminar_20260611.mp4 >}}
