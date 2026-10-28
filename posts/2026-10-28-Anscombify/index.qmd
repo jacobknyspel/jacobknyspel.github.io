@@ -1,0 +1,57 @@
+---
+title: "Anscombify"
+description: "A ShinyApp to turn images into scatterplots with the means, variances and covariance of the Anscombe Quartet."
+date: "2026-10-28"
+categories: [statistics, R, ShinyApp]
+draft: false
+image: labubu.png
+toc: false
+format:
+  html:
+    title-block-banner: false
+    include-in-header:
+      text: |
+        <style>
+          #title-block-header {
+            display: none;
+          }
+          #anscombify-images,
+          #anscombify-images .quarto-layout-panel,
+          #anscombify-images .quarto-figure,
+          #anscombify-images figure,
+          #anscombify-images figcaption {
+            margin-bottom: 0;
+          }
+          #anscombify-note {
+            margin-top: 1rem;
+            margin-bottom: 0.25rem;
+          }
+        </style>
+---
+
+## <i class="fa-solid fa-magnifying-glass-chart"></i> Visualise your data!
+
+That's the message of Anscombe's Quartet. It's something that professors have drilled into the heads of generations of budding scientists. Even if you're unfamiliar with the name, chances are you've seen Anscombe's Quartet before. It really is a cornerstone of statistical pedagogy. Unfortunately, it's also quite boring and ugly. Sorry!
+
+**Anscombify** is a ShinyApp that turns an image of your choosing (or a lovely Labubu) into a scatterplot with the means, variances and covariance of the original quartet.
+
+::: {#anscombify-images layout-ncol=2}
+![Anscombe's Quartet](quartet.png)
+
+![Anscombe's Labubu](labubu.png)
+:::
+
+::: {#anscombify-note .callout-note}
+## *You can access Anscombify below or through * [*Posit Cloud*](https://jacobknyspel-anscombify.share.connect.posit.cloud){target="_blank"} *(opens a new tab)*
+:::
+
+::: {.column-screen-inset}
+```{=html}
+<iframe
+  src="https://jacobknyspel-anscombify.share.connect.posit.cloud"
+  title="Anscombify interactive app"
+  style="width:100%; height:1100px; border:0;"
+  loading="lazy">
+</iframe>
+```
+:::
