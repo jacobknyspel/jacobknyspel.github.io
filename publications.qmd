@@ -6,6 +6,17 @@ title: "Publications"
 ## Last updated: 26/09/2026
 :::
 
+## Preprints
+
+<ul class="fa-ul">
+
+  <li class="li-pad"><span class="fa-li"><i class="fa-solid fa-file-pen"></i></span>
+    <u>**Knyspel, J.**</u>, Wong, C.C.Y., & Coleman, J.R.I. (2026). Genetic and environmental influences on networks of depression, anxiety, and post-traumatic stress symptoms. *Research Square*. <https://doi.org/10.21203/rs.3.rs-11484197/v1><br>
+    [<span class="badge bg-info bg-link">Download PDF {{<fa file-pdf>}}</span>](https://www.researchsquare.com/article/rs-11484197/v1.pdf?c=1794579213000)
+  </li>
+  
+</ul>
+
 ## 2026
 
 <ul class="fa-ul">
