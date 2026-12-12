@@ -22,6 +22,14 @@ title: "Publications"
 <ul class="fa-ul">
 
   <li class="li-pad"><span class="fa-li"><i class="fa-solid fa-file-pen"></i></span>
+    Zavos, H.M.S.\*, <u>**Knyspel, J.**</u>\*, Forbes, G., Jones, C., & McAdams, T.A. (2026). Understanding the longitudinal relationship between hormonal contraception and emotional problems: insights from a monozygotic twin differences study. *BMC Medicine*, *24*(689). <https://doi.org/10.1186/s12916-026-05424-4><br>
+    *\* Joint first authors*<br>
+    <span class="badge bg-success">Open Access {{<ai open-access>}}</span>
+    [<span class="badge bg-info bg-link">Download PDF {{<fa file-pdf>}}</span>](https://link.springer.com/content/pdf/10.1186/s12916-026-05424-4.pdf)
+    [<span class="badge bg-info bg-link">View Preregistration {{<ai osf>}}</span>](https://osf.io/rvqkb/)
+  </li>
+
+  <li class="li-pad"><span class="fa-li"><i class="fa-solid fa-file-pen"></i></span>
     <u>**Knyspel, J.**</u>, Kakar, S., Carnegie, A., Kalsi, G., Meldrum. L., Smith, I., Bristow, S., Davies, M., Armour, C., Eley, T.C., Breen, G., Wong, C.C.Y., & Coleman, J.R.I. (2026). Identifying differential interactions of traumatic experiences with genetic risk for posttraumatic stress disorder. *European Journal of Psychotraumatology*, *17*(1), 2709319. <https://doi.org/10.1080/20008066.2026.2709319><br>
     <span class="badge bg-success">Open Access {{<ai open-access>}}</span>
     [<span class="badge bg-info bg-link">Download PDF {{<fa file-pdf>}}</span>](https://www.tandfonline.com/doi/pdf/10.1080/20008066.2026.2709319?download=true)
